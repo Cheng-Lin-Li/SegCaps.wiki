@@ -1,0 +1,14 @@
+# Welcome to the SegCaps wiki!
+
+## This is the index page for this project.
+
+### 1. Dataset
+### 2. Requirements
+### 3. Execution
+### 4. Program structure
+  4-1. main.py
+  4-2. load_3D_data.py
+  4-3. 
+### 5. Pipeline
+### 6. Future works
+
