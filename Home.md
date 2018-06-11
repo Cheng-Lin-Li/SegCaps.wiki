@@ -10,5 +10,4 @@
   4-2. load_3D_data.py
   4-3. 
 ### 5. Pipeline
-### 6. Future works
-
+### 6. Citation
