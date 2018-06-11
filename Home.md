@@ -11,3 +11,12 @@
   4-3. 
 ### 5. Pipeline
 ### 6. Citation
+This project based on the official codebase of Capsules for Object Segmentation:
+```
+@article{lalonde2018capsules,
+  title={Capsules for Object Segmentation},
+  author={LaLonde, Rodney and Bagci, Ulas},
+  journal={arXiv preprint arXiv:1804.04241},
+  year={2018}
+}
+```
